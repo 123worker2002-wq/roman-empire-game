@@ -1,0 +1,674 @@
+    <!-- Game Board -->
+    <div class="game-board">
+        <!-- Resources -->
+        <div class="sidebar">
+            <h3>💎 الموارد والمعادن</h3>
+            
+            <div class="resource">
+                <h3>🍞 الطعام</h3>
+                <div class="resource-bar">
+                    <div class="resource-fill" style="width: 80%"></div>
+                    <div class="resource-text">800/1000</div>
+                </div>
+            </div>
+
+            <div class="resource">
+                <h3>💰 الذهب</h3>
+                <div class="resource-bar">
+                    <div class="resource-fill" style="width: 60%"></div>
+                    <div class="resource-text">600/1000</div>
+                </div>
+            </div>
+
+            <div class="resource">
+                <h3>🏗️ الحجر</h3>
+                <div class="resource-bar">
+                    <div class="resource-fill" style="width: 45%"></div>
+                    <div class="resource-text">450/1000</div>
+                </div>
+            </div>
+
+            <div class="resource">
+                <h3>🗿 الخشب</h3>
+                <div class="resource-bar">
+                    <div class="resource-fill" style="width: 70%"></div>
+                    <div class="resource-text">700/1000</div>
+                </div>
+            </div>
+
+            <div class="resource">
+                <h3>⚔️ الحديد</h3>
+                <div class="resource-bar">
+                    <div class="resource-fill" style="width: 30%"></div>
+                    <div class="resource-text">300/1000</div>
+                </div>
+            </div>
+
+            <div class="resource">
+                <h3>👥 السكان</h3>
+                <div class="resource-bar">
+                    <div class="resource-fill" style="width: 85%"></div>
+                    <div class="resource-text">850/1000</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main City Map -->
+        <div class="main-area">
+            <h3>🏛️ خريطة المدينة الرومانية</h3>
+            <div class="city-map">
+                <!-- Buildings -->
+                <div class="building" style="top: 20px; left: 30%; width: 120px; height: 80px;">
+                    🏛️<br>الكابيتول<br>القديس
+                </div>
+                
+                <div class="building" style="top: 120px; left: 10%; width: 100px; height: 60px;">
+                    🏟️<br>كولوسيوم<br>(40/100)
+                </div>
+                
+                <div class="building" style="top: 120px; right: 15%; width: 100px; height: 60px;">
+                    ⚔️<br>معسكر<br>عسكري
+                </div>
+                
+                <div class="building" style="top: 220px; left: 5%; width: 100px; height: 60px;">
+                    🌾<br>حقول<br>القمح
+                </div>
+                
+                <div class="building" style="top: 220px; left: 30%; width: 120px; height: 80px;">
+                    🏠<br>منازل<br>السكان
+                </div>
+                
+                <div class="building" style="top: 220px; right: 5%; width: 100px; height: 60px;">
+                    🏭<br>مصنع<br>حديد
+                </div>
+                
+                <div class="building" style="top: 320px; left: 15%; width: 100px; height: 60px;">
+                    💎<br>منجم<br>ذهب
+                </div>
+                
+                <div class="building" style="top: 320px; right: 30%; width: 120px; height: 80px;">
+                    🏛️<br>معبد<br>المحاربين
+                </div>
+            </div>
+
+            <div class="game-controls">
+                <button class="control-btn" onclick="addRandomPopulation()">+10 سكان</button>
+                <button class="control-btn" onclick="harvestFood()">حصاد الطعام</button>
+                <button class="control-btn" onclick="mineGold()">استخراج ذهب</button>
+                <button class="control-btn" onclick="addPopulation()">زيادة سكانية</button>
+                <button class="control-btn" onclick="checkAchievements()">تحقق الإنجازات</button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-number">15</span>
+                    <span class="stat-label">المباني</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">الإنجازات</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">850</span>
+                    <span class="stat-label">السكان</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">3500</span>
+                    <span class="stat-label">إجمالي الموارد</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Military & Info -->
+        <div class="sidebar">
+            <h3>⚔️ العسكرية والأخبار</h3>
+            
+            <div class="resource">
+                <h3>🗡️ الجيوش</h3>
+                <div class="resource-bar">
+                    <div class="resource-fill" style="width: 50%"></div>
+                    <div class="resource-text">500/1000</div>
+                </div>
+            </div>
+
+            <div class="resource">
+                <h3>🏹 الرماة</h3>
+                <div class="resource-bar">
+                    <div class="resource-fill" style="width: 30%"></div>
+                    <div class="resource-text">300/1000</div>
+                </div>
+            </div>
+
+            <div class="resource">
+                <h3>🐎 الفرسان</h3>
+                <div class="resource-bar">
+                    <div class="resource-fill" style="width: 25%"></div>
+                    <div class="resource-text">250/1000</div>
+                </div>
+            </div>
+
+            <div class="resource">
+                <h3>🛡️ الدرع</h3>
+                <div class="resource-bar">
+                    <div class="resource-fill" style="width: 40%"></div>
+                    <div class="resource-text">400/1000</div>
+                </div>
+            </div>
+
+            <div style="background: rgba(255, 215, 0, 0.1); padding: 15px; border-radius: 8px; margin-top: 20px;">
+                <h4 style="color: #FFD700; margin-bottom: 10px;">📰 آخر الأخبار</h4>
+                <p style="font-size: 0.9rem; line-height: 1.4;">
+                    "حاكم جديد يتولى قيادة الإمبراطورية الرومانية... متوقع تطوير أنظمة جديدة لإدارة الموارد والعسكر..."
+                </p>
+            </div>
+
+            <div style="background: rgba(255, 215, 0, 0.1); padding: 15px; border-radius: 8px; margin-top: 15px;">
+                <h4 style="color: #FFD700; margin-bottom: 10px;">🎯 أهداف اليوم</h4>
+                <ul style="font-size: 0.9rem; list-style: none; padding: 0;">
+                    <li style="margin: 5px 0;">✅ بناء مسجد جديد</li>
+                    <li style="margin: 5px 0;">🔄 حصاد الطعام</li>
+                    <li style="margin: 5px 0;">⏳ تدريب 50 محارب</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Achievements -->
+    <div class="achievements">
+        <h3>🏆 الإنجازات والألقاب</h3>
+        
+        <div class="achievement achieved">
+            <span>🏛️ باني المدينة الأولى</span>
+            <span>✅ مُحقق</span>
+        </div>
+        
+        <div class="achievement achieved">
+            <span>👑 حاكم المدينة الكبيرة</span>
+            <span>✅ مُحقق</span>
+        </div>
+        
+        <div class="achievement achieved">
+            <span>⚔️ محارب متمرس</span>
+            <span>✅ مُحقق</span>
+        </div>
+        
+        <div class="achievement">
+            <span>💎 جامع الثروات العظيمة</span>
+            <span>⏳ جاري التقدم</span>
+        </div>
+        
+        <div class="achievement">
+            <span>🌟 إمبراطور روماني عظيم</span>
+            <span>⏳ جاري التقدم</span>
+        </div>
+    </div>
+
+    <!-- Building Menu -->
+    <div class="building-menu" id="buildingMenu">
+        <button class="close-menu" onclick="closeBuildingMenu()">&times;</button>
+        <h3 id="buildingTitle">معلومات المبنى</h3>
+        <div id="buildingInfo"></div>
+        <div class="building-options" id="buildingOptions"></div>
+    </div>
+</div>
+
+<!-- Login Screen -->
+<div class="login-screen" id="loginScreen">
+    <div class="login-form">
+        <h2>🏛️ دخول الإمبراطورية الرومانية</h2>
+        
+        <div class="features">
+            <h3>✨ الميزات المتضمنة</h3>
+            <ul>
+                <li>🏗️ إدارة شاملة للمباني والموارد</li>
+                <li>⚔️ نظام عسكري متطور</li>
+                <li>👥 نظام تسيير السكان والنمو</li>
+                <li>🏆 نظام الإنجازات والألقاب</li>
+                <li>💎 نظام الموارد المتقدمة</li>
+                <li>📱 واجهة مستخدم محسنة للهواتف</li>
+                <li>🎯 مهام يومية وأهداف تفاعلية</li>
+                <li>🗺️ خريطة تفاعلية للمدينة</li>
+            </ul>
+        </div>
+
+        <div class="credentials">
+            <h3>🔑 بيانات الدخول</h3>
+            <div class="role">مالك / rome123_master_reset_2025</div>
+            <div class="role">مشرف / mod123</div>
+            <div class="role">مدير / admin123</div>
+            <div class="role">محرر / edit123</div>
+        </div>
+
+        <div class="instructions">
+            <h3>📋 تعليمات الاستخدام</h3>
+            <ol>
+                <li>اختر بيانات الدخول المناسبة</li>
+                <li>أدخل اسم المستخدم وكلمة المرور</li>
+                <li>اضغط على "دخول" للبدء</li>
+                <li>استكشف الميزات المختلفة للعبة</li>
+                <li>بنا مدينتك وبن ثروتك</li>
+            </ol>
+        </div>
+
+        <button class="launch-button" onclick="launchGame()">بدء اللعبة الآن</button>
+    </div>
+</div>
+
+<script>
+    // Game State
+    let gameState = {
+        population: 850,
+        food: 800,
+        gold: 600,
+        stone: 450,
+        wood: 700,
+        iron: 300,
+        military: 500,
+        archers: 300,
+        cavalry: 250,
+        shields: 400,
+        buildings: 15,
+        achievements: 3,
+        level: 1,
+        experience: 1500,
+        score: 8500
+    };
+
+    // User accounts
+    const users = {
+        'owner': 'rome123_master_reset_2025',
+        'moderator': 'mod123',
+        'admin': 'admin123',
+        'editor': 'edit123'
+    };
+
+    // Building data
+    const buildings = {
+        'capitol': {
+            name: 'الكابيتول المقدس',
+            description: 'المبنى الإداري الرئيسي للإمبراطورية',
+            cost: { gold: 500, stone: 300, wood: 200 },
+            income: { gold: 100 },
+            level: 5
+        },
+        'colosseum': {
+            name: 'الكولوسيوم',
+            description: 'مبنى ترفيهي يرفع معنويات السكان',
+            cost: { gold: 800, stone: 600, iron: 200 },
+            income: { population: 20 },
+            level: 3
+        },
+        'military': {
+            name: 'المعسكر العسكري',
+            description: 'يدرب الجيوش ويحضرهم للقتال',
+            cost: { gold: 600, iron: 400, wood: 200 },
+            income: { military: 50 },
+            level: 4
+        },
+        'fields': {
+            name: 'حقول القمح',
+            description: 'تنتج الطعام للسكان',
+            cost: { gold: 200, wood: 300 },
+            income: { food: 100 },
+            level: 6
+        },
+        'houses': {
+            name: 'منازل السكان',
+            description: 'توفر السكن للسكان',
+            cost: { stone: 200, wood: 150 },
+            income: { population: 30 },
+            level: 8
+        },
+        'iron': {
+            name: 'مصنع الحديد',
+            description: 'يستخرج الحديد للصناعة',
+            cost: { gold: 400, stone: 300 },
+            income: { iron: 80 },
+            level: 3
+        },
+        'gold': {
+            name: 'منجم الذهب',
+            description: 'يستخرج الذهب للثروة',
+            cost: { gold: 300, stone: 200 },
+            income: { gold: 120 },
+            level: 2
+        },
+        'temple': {
+            name: 'معبد المحاربين',
+            description: 'يرفع معنويات الجنود',
+            cost: { gold: 700, stone: 500, iron: 150 },
+            income: { military: 30, experience: 50 },
+            level: 2
+        }
+    };
+
+    // Functions
+    function launchGame() {
+        const username = prompt('ادخل اسم المستخدم:');
+        const password = prompt('ادخل كلمة المرور:');
+        
+        if (username && password && users[username] === password) {
+            document.getElementById('loginScreen').style.display = 'none';
+            updateDisplay();
+            startGameLoop();
+        } else {
+            alert('بيانات الدخول غير صحيحة!');
+        }
+    }
+
+    function updateDisplay() {
+        // Update resource bars
+        const resourceBars = document.querySelectorAll('.resource-fill');
+        const resourceTexts = document.querySelectorAll('.resource-text');
+        
+        if (resourceBars.length >= 6) {
+            resourceBars[0].style.width = `${(gameState.food / 1000) * 100}%`;
+            resourceTexts[0].textContent = `${gameState.food}/1000`;
+            
+            resourceBars[1].style.width = `${(gameState.gold / 1000) * 100}%`;
+            resourceTexts[1].textContent = `${gameState.gold}/1000`;
+            
+            resourceBars[2].style.width = `${(gameState.stone / 1000) * 100}%`;
+            resourceTexts[2].textContent = `${gameState.stone}/1000`;
+            
+            resourceBars[3].style.width = `${(gameState.wood / 1000) * 100}%`;
+            resourceTexts[3].textContent = `${gameState.wood}/1000`;
+            
+            resourceBars[4].style.width = `${(gameState.iron / 1000) * 100}%`;
+            resourceTexts[4].textContent = `${gameState.iron}/1000`;
+            
+            resourceBars[5].style.width = `${(gameState.population / 1000) * 100}%`;
+            resourceTexts[5].textContent = `${gameState.population}/1000`;
+        }
+
+        // Update military bars
+        const militaryBars = document.querySelectorAll('.resource');
+        if (militaryBars.length >= 9) {
+            const militaryTexts = militaryBars[6].querySelector('.resource-text');
+            const militaryFill = militaryBars[6].querySelector('.resource-fill');
+            militaryFill.style.width = `${(gameState.military / 1000) * 100}%`;
+            militaryTexts.textContent = `${gameState.military}/1000`;
+            
+            const archersTexts = militaryBars[7].querySelector('.resource-text');
+            const archersFill = militaryBars[7].querySelector('.resource-fill');
+            archersFill.style.width = `${(gameState.archers / 1000) * 100}%`;
+            archersTexts.textContent = `${gameState.archers}/1000`;
+            
+            const cavalryTexts = militaryBars[8].querySelector('.resource-text');
+            const cavalryFill = militaryBars[8].querySelector('.resource-fill');
+            cavalryFill.style.width = `${(gameState.cavalry / 1000) * 100}%`;
+            cavalryTexts.textContent = `${gameState.cavalry}/1000`;
+        }
+
+        // Update stats
+        const stats = document.querySelectorAll('.stat-number');
+        if (stats.length >= 4) {
+            stats[0].textContent = gameState.buildings;
+            stats[1].textContent = gameState.achievements;
+            stats[2].textContent = gameState.population;
+            stats[3].textContent = gameState.food + gameState.gold + gameState.stone + gameState.wood + gameState.iron;
+        }
+    }
+
+    function addRandomPopulation() {
+        const randomPop = Math.floor(Math.random() * 20) + 5;
+        gameState.population += randomPop;
+        gameState.gold += Math.floor(randomPop / 2);
+        updateDisplay();
+        
+        // Show notification
+        showNotification(`+${randomPop} سكان جديد تم إضافتهم!`, 'success');
+    }
+
+    function harvestFood() {
+        const harvestAmount = Math.floor(Math.random() * 100) + 50;
+        gameState.food += harvestAmount;
+        gameState.population += Math.floor(harvestAmount / 20);
+        updateDisplay();
+        
+        showNotification(`تم حصاد ${harvestAmount} وحدة من الطعام!`, 'success');
+    }
+
+    function mineGold() {
+        const goldAmount = Math.floor(Math.random() * 80) + 30;
+        gameState.gold += goldAmount;
+        gameState.level += 1;
+        updateDisplay();
+        
+        showNotification(`استخراج ${goldAmount} قطعة ذهبية!`, 'success');
+    }
+
+    function addPopulation() {
+        if (gameState.food >= 20) {
+            gameState.food -= 20;
+            gameState.population += 10;
+            gameState.gold += 5;
+            updateDisplay();
+            
+            showNotification('تم زيادة 10 سكان!', 'success');
+        } else {
+            showNotification('لا يوجد طعام كافي!', 'error');
+        }
+    }
+
+    function checkAchievements() {
+        const achievements = document.querySelectorAll('.achievement');
+        let newAchievement = false;
+        
+        if (gameState.population >= 1000 && !achievements[3].classList.contains('achieved')) {
+            achievements[3].classList.add('achieved');
+            achievements[3].querySelector('span:last-child').textContent = '✅ مُحقق';
+            gameState.achievements++;
+            newAchievement = true;
+            showNotification('🏆 تم فتح إنجاز: جامع الثروات العظيمة!', 'success');
+        }
+        
+        if (gameState.buildings >= 20 && !achievements[4].classList.contains('achieved')) {
+            achievements[4].classList.add('achieved');
+            achievements[4].querySelector('span:last-child').textContent = '✅ مُحقق';
+            gameState.achievements++;
+            newAchievement = true;
+            showNotification('🌟 تم فتح إنجاز: إمبراطور روماني عظيم!', 'success');
+        }
+        
+        if (newAchievement) {
+            updateDisplay();
+        } else {
+            showNotification('🎯 مهام مكتملة بالفعل!', 'info');
+        }
+    }
+
+    function showNotification(message, type = 'info') {
+        const notification = document.createElement('div');
+        notification.style.cssText = `
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: ${type === 'success' ? '#4CAF50' : type === 'error' ? '#f44336' : '#2196F3'};
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            z-index: 3000;
+            font-size: 14px;
+            font-weight: bold;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            transform: translateX(300px);
+            transition: transform 0.3s ease;
+        `;
+        notification.textContent = message;
+        document.body.appendChild(notification);
+        
+        setTimeout(() => {
+            notification.style.transform = 'translateX(0)';
+        }, 100);
+        
+        setTimeout(() => {
+            notification.style.transform = 'translateX(300px)';
+            setTimeout(() => {
+                document.body.removeChild(notification);
+            }, 300);
+        }, 3000);
+    }
+
+    // Add building click handlers
+    document.addEventListener('DOMContentLoaded', function() {
+        const buildings = document.querySelectorAll('.building');
+        buildings.forEach((building, index) => {
+            building.addEventListener('click', () => {
+                const buildingKeys = Object.keys(gameState.buildings || {});
+                const buildingKey = buildingKeys[index];
+                showBuildingInfo(buildingKey || 'capitol');
+            });
+        });
+    });
+
+    function showBuildingInfo(buildingKey) {
+        const building = buildings[buildingKey];
+        if (!building) return;
+        
+        const menu = document.getElementById('buildingMenu');
+        const title = document.getElementById('buildingTitle');
+        const info = document.getElementById('buildingInfo');
+        const options = document.getElementById('buildingOptions');
+        
+        title.textContent = building.name;
+        info.innerHTML = `
+            <p style="margin-bottom: 15px;">${building.description}</p>
+            <p><strong>المستوى:</strong> ${building.level}</p>
+            <p><strong>التكلفة:</strong> 
+                ${Object.entries(building.cost).map(([resource, amount]) => 
+                    `${getResourceName(resource)}: ${amount}`
+                ).join(', ')}
+            </p>
+        `;
+        
+        options.innerHTML = `
+            <button class="building-option" onclick="upgradeBuilding('${buildingKey}')">
+                ترقية المبنى (تكلفة: ${Object.values(building.cost).reduce((a, b) => a + b, 0)})
+            </button>
+            <button class="building-option" onclick="collectFromBuilding('${buildingKey}')">
+                جمع الموارد من المبنى
+            </button>
+        `;
+        
+        menu.style.display = 'block';
+    }
+
+    function closeBuildingMenu() {
+        document.getElementById('buildingMenu').style.display = 'none';
+    }
+
+    function getResourceName(resource) {
+        const names = {
+            gold: 'ذهب',
+            stone: 'حجر',
+            wood: 'خشب',
+            iron: 'حديد',
+            food: 'طعام',
+            population: 'سكان',
+            military: 'عسكري',
+            archers: 'رماة',
+            cavalry: 'فرسان',
+            shields: 'درع',
+            experience: 'خبرة'
+        };
+        return names[resource] || resource;
+    }
+
+    function upgradeBuilding(buildingKey) {
+        const building = buildings[buildingKey];
+        if (!building) return;
+        
+        // Check if player has enough resources
+        let canUpgrade = true;
+        Object.entries(building.cost).forEach(([resource, cost]) => {
+            if (gameState[resource] < cost) {
+                canUpgrade = false;
+            }
+        });
+        
+        if (canUpgrade) {
+            // Deduct costs
+            Object.entries(building.cost).forEach(([resource, cost]) => {
+                gameState[resource] -= cost;
+            });
+            
+            // Upgrade building
+            building.level++;
+            
+            // Apply income
+            Object.entries(building.income).forEach(([resource, amount]) => {
+                gameState[resource] += amount;
+            });
+            
+            updateDisplay();
+            closeBuildingMenu();
+            showNotification(`تم ترقية ${building.name} إلى المستوى ${building.level}!`, 'success');
+        } else {
+            showNotification('موارد غير كافية للترقية!', 'error');
+        }
+    }
+
+    function collectFromBuilding(buildingKey) {
+        const building = buildings[buildingKey];
+        if (!building) return;
+        
+        const income = Object.entries(building.income);
+        let collected = '';
+        
+        income.forEach(([resource, amount]) => {
+            gameState[resource] += amount;
+            collected += `${getResourceName(resource)}: +${amount} `;
+        });
+        
+        updateDisplay();
+        closeBuildingMenu();
+        showNotification(`تم جمع: ${collected}`, 'success');
+    }
+
+    function startGameLoop() {
+        // Update game state every 5 seconds
+        setInterval(() => {
+            // Passive income
+            gameState.gold += Math.floor(gameState.population / 10);
+            gameState.food += Math.floor(gameState.population / 20);
+            
+            // Random events
+            if (Math.random() < 0.1) {
+                const randomEvents = [
+                    () => { gameState.population += 5; showNotification('مهاجرون جدد وصلوا للمدينة!', 'success'); },
+                    () => { gameState.gold += 50; showNotification('تجار أضافوا للثروة!', 'success'); },
+                    () => { gameState.wood += 30; showNotification('حطابون أضافوا للخشب!', 'success'); },
+                    () => { gameState.military += 10; showNotification('جنود جدد تطوعوا!', 'success'); }
+                ];
+                
+                const randomEvent = randomEvents[Math.floor(Math.random() * randomEvents.length)];
+                randomEvent();
+            }
+            
+            updateDisplay();
+        }, 5000);
+    }
+
+    // Initialize the game
+    document.addEventListener('DOMContentLoaded', function() {
+        // Add building click listeners
+        const buildingElements = document.querySelectorAll('.building');
+        buildingElements.forEach(building => {
+            building.addEventListener('click', function() {
+                const buildingName = this.textContent.trim().split('\n')[1]; // Get the middle line
+                let buildingKey = 'capitol';
+                
+                if (buildingName.includes('كولوسيوم')) buildingKey = 'colosseum';
+                else if (buildingName.includes('معسكر')) buildingKey = 'military';
+                else if (buildingName.includes('حقول')) buildingKey = 'fields';
+                else if (buildingName.includes('منازل')) buildingKey = 'houses';
+                else if (buildingName.includes('مصنع')) buildingKey = 'iron';
+                else if (buildingName.includes('منجم')) buildingKey = 'gold';
+                else if (buildingName.includes('معبد')) buildingKey = 'temple';
+                
+                showBuildingInfo(buildingKey);
+            });
+        });
+    });
+</script>
